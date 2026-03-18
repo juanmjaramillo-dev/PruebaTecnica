@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ATLAS_TESORERIA_FLEX",
+    "title": "Atlas Tesoreria Flexible",
+    "minimumCommitment": 75000,
+    "track": "Reserva",
+    "thesis": "Estrategia para administrar caja de corto plazo con liquidez alta y lectura estable de retorno.",
+    "tempo": "Estable",
+    "targetReturn": 11.2
+  },
+  {
+    "id": "ORBITA_ENERGIA_ANDINA",
+    "title": "Orbita Energia Andina",
+    "minimumCommitment": 125000,
+    "track": "Crecimiento",
+    "thesis": "Exposición táctica al corredor energético regional con horizonte medio y sesgo sectorial.",
+    "tempo": "Balanceado",
+    "targetReturn": 13.6
+  },
+  {
+    "id": "NEXO_CREDITO_PRIVADO",
+    "title": "Nexo Credito Privado",
+    "minimumCommitment": 50000,
+    "track": "Reserva",
+    "thesis": "Vehículo de renta privada para elevar rendimiento esperado manteniendo una volatilidad acotada.",
+    "tempo": "Balanceado",
+    "targetReturn": 14.5
+  },
+  {
+    "id": "AURORA_ACCIONES_GLOBALES",
+    "title": "Aurora Acciones Globales",
+    "minimumCommitment": 250000,
+    "track": "Crecimiento",
+    "thesis": "Canasta de renta variable internacional para perfiles que priorizan expansión y aceptan oscilación mayor.",
+    "tempo": "Dinamico",
+    "targetReturn": 18.9
+  },
+  {
+    "id": "PULSO_TACTICO_LOCAL",
+    "title": "Pulso Tactico Local",
+    "minimumCommitment": 100000,
+    "track": "Reserva",
+    "thesis": "Asignación activa sobre oportunidades locales de renta fija con maniobra táctica y foco defensivo.",
+    "tempo": "Estable",
+    "targetReturn": 12.4
+  }
+]
